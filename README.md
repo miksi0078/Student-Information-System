@@ -12,7 +12,7 @@ Student-Information-System
 ├── Student.h          → Header file (class declaration)
 ├── Student.cpp        → Implementation file (function definitions)
 ├── main.cpp           → Main program (object creation and execution)
-├── UML_Diagram.jpg    → UML diagram of the Student class (optional)
+├── UML_Diagram.jpg.jpg → UML diagram of the Student class
 └── README.md          → Project description file
 
 ---
@@ -31,7 +31,13 @@ Student-Information-System
 
 1. Open any C++ compiler such as Dev-C++, Code::Blocks, or Visual Studio Code.
 2. Make sure all three files (Student.h, Student.cpp, and main.cpp) are in the same folder.
-3. Compile and run the main.cpp file.
+3. Compile both implementation files together:
+
+   ```bash
+   g++ -std=c++11 main.cpp Student.cpp -o student_system
+   ```
+
+   Run `./student_system` on Linux/macOS. On Windows, compile with `-o student_system.exe` and run `.\student_system.exe` in PowerShell.
 4. The program will show constructor and destructor calls, along with student information and grade results.
 
 ---
@@ -57,7 +63,6 @@ Grade: A
 ## Developer Information
 
 Name: Muhammad Ilyas (Miksi)
-Roll No: L1F24BSAI0078
 Department: BS Artificial Intelligence
 University: University of Central Punjab, Lahore
 
@@ -65,7 +70,7 @@ University: University of Central Punjab, Lahore
 
 ## GitHub Repository
 
-GitHub Link: [https://github.com/miksi0078]
+[Muhammad Ilyas on GitHub](https://github.com/miksi0078)
 
 ---
 
